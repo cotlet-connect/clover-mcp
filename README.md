@@ -105,6 +105,90 @@ python3 clover_agent.py tools     # list Cotlet.dev tools
 python3 clover_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Clover
+
+These are real jobs Clover users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Clover account.
+
+### Tips and sales reports
+
+#### Can ChatGPT or Claude find the tips stuck at zero after close-out in Clover so I can fix them?
+
+Yes. With Cotlet, ChatGPT or Claude opens Transactions in your signed-in Clover account, goes through the batches closed in the last 7 days and lists every order still at zero tip, with the server and the amount. Nothing changes until you say yes.
+
+Ask your agent: "List every Clover batch closed in the last 7 days that still has tips at zero, with the order, the server and the amount."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or a script to get the list of orders to fix.
+
+#### How do I get yesterday's sales from every one of my Clover shops into one Google Sheet?
+
+Yes. With Cotlet, your agent opens Sales Summary for each shop in your signed-in Clover account, reads yesterday's figures and adds one row per shop to your Google Sheet, signed in in the same Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Pull yesterday's Sales Summary for each of my Clover shops and add one row per shop to my Google Sheet."
+
+As an API endpoint: Yes. Save the daily pull as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to fill the sheet before you open.
+
+#### How do I export last week's Clover item sales and transactions to a file without scripting?
+
+Yes. Clover lets you export sales data from the Dashboard reports. With Cotlet, your agent opens Item and Service sales and Transactions for the dates you name, downloads the files and gives you the totals per day.
+
+Ask your agent: "Export last week's Clover item sales and transactions and give me the files with totals per day."
+
+As an API endpoint: Yes. Save the export as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get last week's file.
+
+### Menu and delivery orders
+
+#### Which items are marked unavailable in Clover right now, and which delivery orders were cancelled last week?
+
+Partly. Cotlet reads the items marked unavailable or out of stock under Inventory in your signed-in Clover account. Cancelled delivery orders show up only where your delivery app sends them, so your agent can also read them in that dashboard, signed in in the same Cloud Browser.
+
+Ask your agent: "Which items are marked unavailable or out of stock in Clover right now, and which of last week's Uber Eats orders were cancelled?"
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the list by email.
+
+#### Can AI change my Clover menu prices and modifiers and mark an item unavailable, but only after I approve?
+
+Yes. With Cotlet, your agent opens Items and Modifier groups under Inventory in your signed-in Clover account and lists every price change, modifier edit and item to mark unavailable. Nothing changes until you say yes to the list.
+
+Ask your agent: "Raise every pizza by 1 dollar and mark Calamari unavailable in Clover. Show me the changes first and apply only after my OK."
+
+### Staff and removed tickets
+
+#### Can ChatGPT or Claude show me who removed or deleted tickets in Clover?
+
+Yes. With Cotlet, your agent reads the removed items and voided orders in your Clover Reports by employee, then checks Employees and Permissions to list who can delete tickets. It only reads, so nothing changes in Clover.
+
+Ask your agent: "Show the removed items and voided orders from the last 14 days by employee and list the Clover employees who can delete tickets."
+
+As an API endpoint: Yes. Save the report as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send the list to your inbox.
+
+### Fees and deposits
+
+#### Can ChatGPT or Claude check my Clover processing fees and deposits against the statement?
+
+Partly. Your effective rate needs deposits and fees from your statements plus sales from Reports. With Cotlet, your agent reads those pages in your signed-in Clover account, works out the rate for each month and flags any month it jumped. It only reads.
+
+Ask your agent: "Compare this month's Clover deposits and fees with my sales and tell me my effective rate and any month it jumped."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+### Stock and customers
+
+#### Can ChatGPT or Claude tell me what food I used per dish and which Clover items are low on stock?
+
+Partly. Clover's Inventory holds stock counts and the levels you set for the items you track. With Cotlet, your agent reads units sold and stock for those items and lists what to reorder. Use per dish works only for ingredients you track as items.
+
+Ask your agent: "Which of my tracked Clover items sold the most this week and which are below the stock level I set? List the ones to reorder."
+
+As an API endpoint: Yes. Save the stock check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get the reorder list.
+
+#### How do I get my Clover customers into my email or loyalty list?
+
+Yes. With Cotlet, your agent reads the Customers page in your signed-in Clover account with email and last visit, then adds the ones who gave an email and ordered online last month to your email tool, signed in in the same Cloud Browser. Nothing is added until you say yes.
+
+Ask your agent: "Read my Clover customers with email and last visit and add the ones who ordered online last month to my email list."
+
+As an API endpoint: Yes. Save the customer read as an endpoint in Cotlet and call it weekly from n8n or Make to keep your email list current.
+
 ## Questions from Clover users
 
 **Does Clover have an API?**
